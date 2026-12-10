@@ -4,11 +4,7 @@
 
 > **中文简介**：这是一套把 **Google AI Pro 会员（Colab 云端 GPU 点数 + Google One / Drive 大容量云盘）** 与 **本地消费级显卡（如 RTX 3060 6GB）** 榨干的实战开源方案：用 **ComfyUI + 本地 4K 超分模型（4x_NMKD-Siax_200k）** 承接免费锐化与后期，用 **Google Colab + Colab Tools 桌面客户端 + Google Drive 持久化模型仓库** 承接云端高显存（L4 / A100）短视频生成、科普中文排版生图与 AI 扩散重建超分，并附带 7 套按场景分好类、画布自带中文说明卡片的 ComfyUI 开箱工作流与全部实战避坑脚本。
 >
-> **顺带一提谷歌全家桶真好用！我是谷歌的信徒，哈基米！**
->
 > **English Summary**: A practical, end-to-end hybrid AI production stack unlocking the full potential of **Google AI Pro (Google Colab Compute Units + Google One / Google Drive persistent storage)** paired with a **local consumer GPU (e.g., RTX 3060 6GB)**. Run zero-cost local 4K video/image upscaling (`4x_NMKD-Siax_200k`) via ComfyUI and Python scripts, while dispatching heavy cloud workloads (LTX-2.3 video generation, Qwen-Image-2.1 Turbo diagrams & editing, SeedVR2 3B int8 diffusion upscaling) to Google Colab L4/A100 GPUs through `google-colab-cli` and `Colab Tools`, backed by a persistent Google Drive model vault and 7 ready-to-run ComfyUI workflows.
->
-> *By the way, the Google ecosystem is awesome! Proud Google believer — Hakimi!*
 
 ---
 
@@ -246,5 +242,3 @@ Google Drive/
 - [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli)
 - [LJMStark/Colab-Tools](https://github.com/LJMStark/Colab-Tools)
 - 模型开源社区：Lightricks (LTX-2.3)、Qwen / Comfy-Org (Qwen-Image-2.1)、SeedVR2、Nmkd (4x_NMKD-Siax_200k)
-
-最后再说一遍：**谷歌全家桶真好用！我是谷歌的信徒，哈基米！**

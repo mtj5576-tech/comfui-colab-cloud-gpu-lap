@@ -3,8 +3,6 @@
 [English](README.en.md) · [简体中文](README.md)
 
 > **Overview**: A complete hybrid AI creative production stack combining a **local consumer GPU (e.g., RTX 3060 Laptop 6GB)** with **Google AI Pro (Google Colab Cloud GPUs + Google One / Drive multi-TB persistent storage)**. Run free local 4K video/image sharpening (`4x_NMKD-Siax_200k`) via ComfyUI or a streaming FP16 Python CLI, while offloading heavy cloud generation (LTX-2.3 video, MiniMax H3 audio-video, Qwen-Image-2.1 Turbo diagrams/editing, SeedVR2 3B int8 diffusion upscaling) to Google Colab L4/A100 GPUs managed by `google-colab-cli` and `Colab Tools`.
->
-> *By the way, the Google ecosystem is awesome! Proud Google believer — Hakimi!*
 
 ---
 
@@ -123,5 +121,3 @@ Copy `workflows/*.json` into both your local `E:\comfui\user\default\workflows\`
 - [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) · [ComfyUI-VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) · [ComfyUI-KJNodes](https://github.com/kijai/ComfyUI-KJNodes)
 - [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) · [LJMStark/Colab-Tools](https://github.com/LJMStark/Colab-Tools)
 - Open-weights creators: Lightricks, Qwen / Comfy-Org, SeedVR2, Nmkd
-
-*Once again: Google ecosystem is awesome! Proud Google believer — Hakimi!*
